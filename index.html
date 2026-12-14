@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Егор Филиппов — Lead Product &amp; AI Designer</title>
+  <meta name="description" content="Lead Product Designer в WB Такси, до этого 3 года в Яндексе (>10M MAU). Мобильные продукты, дизайн-системы, лендинги, 3D и AI-инженерия." />
+  <meta property="og:title" content="Егор Филиппов — Lead Product &amp; AI Designer" />
+  <meta property="og:description" content="Мобильные продукты, дизайн-системы, арт-дирекшн и AI-инструменты для дизайна." />
+  <meta property="og:image" content="assets/klikk-og.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black: #000000;
+      --middle-gray: #757575;
+      --secondary-gray: #4e4e4e;
+      --white-gray: #eaeaea;
+      --ultra-white-gray: #f5f5f5;
+      --green: #01cb52;
+      --divider: rgba(217, 217, 217, 0.5);
+      --motion-gentle: cubic-bezier(0.22, 1, 0.36, 1);
+      --font-mono: 'Ubuntu Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+      --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { min-width: 320px; min-height: 100%; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: var(--black);
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 18px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+      overflow-x: clip;
+    }
+
+    p, h1, h2, h3, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+    img { display: block; max-width: 100%; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.32s var(--motion-gentle);
+    }
+    .text-link, .nav-link-label {
+      text-decoration-line: underline;
+      text-decoration-color: rgba(0, 0, 0, 0.3);
+      text-underline-offset: 2px;
+      text-decoration-thickness: 0.5px;
+    }
+    a:hover, a:focus-visible { color: var(--green); }
+    a:focus-visible, button:focus-visible {
+      outline: 1.5px solid var(--black);
+      outline-offset: 3px;
+    }
+    .project-viewer-sidebar:focus:not(:focus-visible),
+    .project-viewer:focus { outline: none; }
+
+    .portfolio {
+      --top-space: 32px;
+      --bottom-space: 56px;
+      padding: var(--top-space) 16px var(--bottom-space);
+      background: #ffffff;
+      color: var(--black);
+      overflow-x: clip;
+    }
+    .portfolio-column {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 44px;
+    }
+
+    /* Intro & Header */
+    .intro {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .name-row {
+      width: 100%;
+      max-width: 400px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .header-identity {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .header-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #111111;
+      overflow: hidden;
+      flex: none;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 0;
+      cursor: pointer;
+      transition: transform 0.25s var(--motion-gentle), border-color 0.25s ease;
+    }
+    .header-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+    }
+    .header-avatar:hover {
+      transform: scale(1.08);
+      border-color: var(--green);
+    }
+    .name-row h1 {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: normal;
+      white-space: nowrap;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: none;
+    }
+    .header-cases-button {
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 3px;
+      border: 1px solid var(--white-gray);
+      background: var(--ultra-white-gray);
+      color: var(--secondary-gray);
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 18px;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+    .header-cases-button:hover {
+      color: var(--black);
+      border-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .header-talk-button {
+      position: relative;
+      height: 24px;
+      padding: 0 9px;
+      border-radius: 3px;
+      border: 1px solid var(--white-gray);
+      background: #ffffff;
+      color: var(--black);
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 18px;
+      letter-spacing: -0.32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: color 0.32s var(--motion-gentle), border-color 0.32s var(--motion-gentle), transform 0.18s var(--motion-gentle);
+    }
+    .header-talk-button::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: 4px;
+      background: conic-gradient(from var(--a, 0deg), rgba(1,203,82,0.55), rgba(0,122,255,0.45), rgba(1,203,82,0.1), rgba(1,203,82,0.55));
+      opacity: 0;
+      z-index: -1;
+      filter: blur(3px);
+      transition: opacity 0.32s var(--motion-gentle);
+    }
+    .header-talk-button:hover {
+      color: var(--green);
+      border-color: rgba(1, 203, 82, 0.45);
+    }
+    .header-talk-button:hover::before { opacity: 0.85; }
+    .header-talk-button:active { transform: scale(0.95); }
+
+    /* Showcase Carousel */
+    .photo-carousel {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      user-select: none;
+    }
+    .photo-viewport {
+      width: 100%;
+      height: 256px;
+      border-radius: 6px;
+      background: var(--ultra-white-gray);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      transform: scale(1);
+      transition: transform 0.42s var(--motion-gentle), box-shadow 0.42s var(--motion-gentle);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .photo-viewport:hover {
+        transform: scale(1.014);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      }
+    }
+    .photo-viewport:active { transform: scale(0.992); }
+    .photo-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: translateX(10px) scale(0.99);
+      transition: opacity 0.38s var(--motion-gentle), transform 0.38s var(--motion-gentle);
+      pointer-events: none;
+      background: #f3f3f5;
+    }
+    .photo-slide.is-current {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+      pointer-events: auto;
+    }
+    .photo-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .photo-slide.fit-contain { background: #1c222e; }
+    .photo-slide.fit-contain img { object-fit: contain; }
+    .photo-slide.pos-top img { object-position: center top; }
+
+    .photo-caption {
+      width: 100%;
+      max-width: 400px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      font-size: 13.5px;
+      color: var(--middle-gray);
+      gap: 12px;
+    }
+    .caption-copy {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .caption-sub {
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--middle-gray);
+    }
+    .caption-open-btn {
+      border: 0;
+      background: none;
+      padding: 0;
+      font: inherit;
+      color: var(--secondary-gray);
+      text-align: left;
+      cursor: pointer;
+      text-decoration-line: underline;
+      text-decoration-color: rgba(0, 0, 0, 0.3);
+      text-underline-offset: 2px;
+      text-decoration-thickness: 0.5px;
+      transition: color 0.25s ease;
+    }
+    .caption-open-btn:hover { color: var(--green); }
+    .carousel-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex: none;
+    }
+    .carousel-step-btn {
+      border: 1px solid var(--white-gray);
+      background: #ffffff;
+      color: var(--secondary-gray);
+      font: inherit;
+      font-size: 12px;
+      line-height: 16px;
+      padding: 1px 6px;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .carousel-step-btn:hover {
+      color: var(--black);
+      border-color: rgba(0, 0, 0, 0.25);
+    }
+    .carousel-counter {
+      font-size: 12px;
+      color: var(--middle-gray);
+      font-variant-numeric: tabular-nums;
+      min-width: 36px;
+      text-align: center;
+    }
+
+    /* Sections in 400px column */
+    .col-inner {
+      width: 100%;
+      max-width: 400px;
+      position: relative;
+    }
+
+    .biography {
+      padding-bottom: 24px;
+      position: relative;
+      font-size: 15.5px;
+      line-height: 21px;
+    }
+    .biography::after,
+    .experience::after,
+    .experience-item + .experience-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--divider);
+    }
+    .biography::after,
+    .experience::after { bottom: 0; }
+    .experience-item + .experience-item::before { top: 0; }
+
+    /* Experience */
+    .experience {
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 24px;
+      position: relative;
+    }
+    .experience-item {
+      position: relative;
+      padding: 20px 0;
+    }
+    .experience-item:first-child { padding-top: 0; }
+    .experience-item:last-child { padding-bottom: 0; }
+
+    .exp-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .exp-company {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .company-mark {
+      width: 15px;
+      height: 15px;
+      border-radius: 3px;
+      display: inline-grid;
+      place-items: center;
+      font-size: 9px;
+      font-weight: 700;
+      color: #fff;
+      flex: none;
+    }
+    .exp-period {
+      font-size: 13px;
+      color: var(--middle-gray);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .exp-role {
+      margin-top: 4px;
+      color: var(--secondary-gray);
+      font-size: 14.5px;
+      line-height: 19px;
+    }
+
+    .metrics-row {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .metric-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 3px;
+      background: var(--ultra-white-gray);
+      color: var(--black);
+      font-size: 12px;
+      line-height: 16px;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric-up { color: var(--green); font-weight: 700; }
+
+    /* Impact Accordions */
+    .experience-impacts {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .impact-trigger {
+      width: 100%;
+      background: none;
+      border: 0;
+      padding: 0;
+      font: inherit;
+      font-size: 14px;
+      line-height: 18px;
+      color: var(--secondary-gray);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      transition: color 0.25s var(--motion-gentle);
+    }
+    .impact-trigger:hover { color: var(--green); }
+    .impact-arrow {
+      display: inline-block;
+      transition: transform 0.28s var(--motion-gentle);
+      flex: none;
+    }
+    .impact-accordion.is-open .impact-arrow { transform: rotate(90deg); }
+    .impact-label {
+      text-decoration: underline;
+      text-decoration-color: rgba(0, 0, 0, 0.25);
+      text-underline-offset: 2px;
+      text-decoration-thickness: 0.5px;
+    }
+    .impact-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.3s var(--motion-gentle), opacity 0.22s ease;
+    }
+    .impact-accordion.is-open .impact-panel {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .impact-panel-inner { overflow: hidden; }
+    .impact-body {
+      padding: 6px 0 4px 18px;
+      font-size: 13.5px;
+      line-height: 18px;
+      color: var(--secondary-gray);
+    }
+
+    /* Project Thumbnails Strip */
+    .project-thumbnails {
+      display: flex;
+      gap: 10px;
+      width: calc(100% + 32px);
+      margin-left: -16px;
+      margin-top: 16px;
+      padding: 6px 16px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+      mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+    }
+    .project-thumbnails::-webkit-scrollbar { display: none; }
+    .project-thumbnail {
+      flex: 0 0 124px;
+      width: 124px;
+      height: 118px;
+      border: 0;
+      padding: 0;
+      border-radius: 6px;
+      background: transparent;
+      cursor: pointer;
+      position: relative;
+      text-align: left;
+    }
+    .project-thumbnail-surface {
+      width: 100%;
+      height: 100%;
+      border-radius: 6px;
+      background: var(--ultra-white-gray);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.35s var(--motion-gentle), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .project-thumbnail:hover .project-thumbnail-surface {
+        transform: translateY(-2px);
+        border-color: rgba(1, 203, 82, 0.65);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      }
+    }
+    .thumb-media {
+      height: 62px;
+      width: 100%;
+      background: #ececef;
+      overflow: hidden;
+      flex: none;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    .thumb-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .thumb-media.metric-thumb {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8px 9px;
+      gap: 2px;
+    }
+    .thumb-media.metric-wb {
+      background: linear-gradient(135deg, #f5f0ff 0%, #ebe2fc 100%);
+    }
+    .thumb-media.metric-wb strong { color: #7c2ae8; }
+    .thumb-media.metric-ya {
+      background: linear-gradient(135deg, #fff6ea 0%, #f7ebda 100%);
+    }
+    .thumb-media.metric-ya strong { color: #fc3f1d; }
+    .metric-thumb strong {
+      font-size: 16px;
+      line-height: 18px;
+    }
+    .metric-thumb span {
+      font-size: 10.5px;
+      line-height: 12px;
+      color: var(--secondary-gray);
+    }
+    .thumb-meta {
+      flex: 1;
+      padding: 7px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #ffffff;
+    }
+    .thumb-kicker { font-size: 10.5px; line-height: 12px; color: var(--middle-gray); }
+    .thumb-title { font-size: 12px; font-weight: 700; line-height: 14px; color: var(--black); }
+
+    /* Core Competencies Accordion */
+    .skills-group { width: 100%; }
+    .skills-trigger {
+      width: 100%;
+      background: none;
+      border: 0;
+      padding: 0;
+      font: inherit;
+      font-size: 15px;
+      color: var(--black);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.25s var(--motion-gentle);
+    }
+    .skills-trigger:hover { color: var(--green); }
+    .skills-group.is-open .impact-arrow { transform: rotate(90deg); }
+    .skills-panel-shell {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.34s var(--motion-gentle), opacity 0.24s ease;
+    }
+    .skills-group.is-open .skills-panel-shell {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .skills-panel-clip { overflow: hidden; }
+    .skills-panel {
+      padding-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .skills-role-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 6px;
+    }
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-left: 14px;
+      font-size: 13.5px;
+      line-height: 18px;
+      color: var(--secondary-gray);
+    }
+    .skills-list li::before {
+      content: "· ";
+      color: var(--middle-gray);
+    }
+
+    /* Footer */
+    .footer {
+      width: 100%;
+      max-width: 400px;
+      color: var(--middle-gray);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      line-height: normal;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* macOS Finder-style Project Viewer Modal */
+    .project-viewer {
+      color: rgba(0, 0, 0, 0.88);
+      background: #fcfcfc;
+      border: 0;
+      border-radius: 22px;
+      width: min(920px, calc(100vw - 24px));
+      height: min(680px, calc(100dvh - 24px));
+      margin: auto;
+      padding: 8px;
+      font: 13px/18px var(--font-ui);
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+    .project-viewer[open] {
+      display: flex;
+      animation: viewer-in 0.28s var(--motion-gentle) both;
+    }
+    .project-viewer::backdrop {
+      background: rgba(248, 248, 250, 0.86);
+      backdrop-filter: blur(8px);
+    }
+    @keyframes viewer-in {
+      from { transform: translateY(8px) scale(0.985); }
+      to { transform: translateY(0) scale(1); }
+    }
+    .project-viewer-sidebar {
+      flex: 0 0 212px;
+      width: 212px;
+      height: 100%;
+      background: rgba(243, 243, 246, 0.85);
+      border-radius: 15px;
+      padding: 10px;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      overflow-y: auto;
+    }
+    .window-controls {
+      display: flex;
+      gap: 7px;
+      padding: 4px 6px 10px;
+    }
+    .window-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 0;
+      cursor: pointer;
+    }
+    .window-close { background: #ff5f57; }
+    .window-min { background: #febc2e; cursor: default; }
+    .window-max { background: #28c840; cursor: default; }
+    .sidebar-section-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--middle-gray);
+      padding: 6px 10px 2px;
+    }
+    .viewer-nav-btn {
+      width: 100%;
+      text-align: left;
+      border: 0;
+      background: transparent;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font: inherit;
+      font-size: 13px;
+      color: inherit;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .viewer-nav-btn:hover { background: rgba(0, 0, 0, 0.05); }
+    .viewer-nav-btn.is-selected {
+      background: rgba(0, 0, 0, 0.08);
+      font-weight: 600;
+    }
+    .sidebar-profile-card {
+      margin-top: auto;
+      padding: 10px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .sidebar-profile-card img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 18%;
+      flex: none;
+    }
+    .sidebar-profile-meta {
+      min-width: 0;
+      font-size: 11.5px;
+      line-height: 14px;
+    }
+    .sidebar-profile-meta strong { display: block; color: var(--black); }
+    .sidebar-profile-meta span { color: var(--middle-gray); }
+
+    .project-viewer-content {
+      flex: 1;
+      min-width: 0;
+      height: 100%;
+      padding: 22px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-y: auto;
+    }
+    .viewer-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--middle-gray);
+    }
+    .viewer-title {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 24px;
+      color: var(--black);
+    }
+    .viewer-desc {
+      font-size: 13.5px;
+      line-height: 19.5px;
+      color: var(--secondary-gray);
+      max-width: 62ch;
+    }
+    .viewer-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .viewer-pill {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 15px;
+      padding: 4px 9px;
+      border-radius: 5px;
+      background: var(--ultra-white-gray);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      color: var(--black);
+    }
+
+    /* Case Gallery inside Finder */
+    .viewer-gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 2px;
+    }
+    .viewer-stage {
+      width: 100%;
+      height: 256px;
+      flex: none;
+      background: #f2f2f5;
+      border-radius: 10px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+    }
+    .viewer-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .viewer-stage-zoom {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(0, 0, 0, 0.7);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+    .viewer-stage-caption {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--secondary-gray);
+    }
+    .viewer-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .viewer-tab-btn {
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      background: #ffffff;
+      color: var(--secondary-gray);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 16px;
+      padding: 4px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .viewer-tab-btn:hover { color: var(--black); border-color: rgba(0, 0, 0, 0.25); }
+    .viewer-tab-btn.is-active {
+      background: #111111;
+      color: #ffffff;
+      border-color: #111111;
+    }
+    .viewer-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 13px 15px;
+      border-radius: 8px;
+      background: #f6f6f8;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      font-size: 13px;
+      line-height: 18.5px;
+      color: var(--secondary-gray);
+    }
+    .viewer-bullets strong { color: var(--black); }
+
+    .viewer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 2px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+    }
+
+    /* Fullscreen Zoom Overlay */
+    .zoom-modal {
+      border: 0;
+      padding: 16px;
+      background: transparent;
+      max-width: min(1180px, calc(100vw - 24px));
+      max-height: calc(100dvh - 24px);
+      margin: auto;
+    }
+    .zoom-modal::backdrop {
+      background: rgba(15, 15, 18, 0.85);
+      backdrop-filter: blur(6px);
+    }
+    .zoom-modal img {
+      max-width: 100%;
+      max-height: calc(100dvh - 96px);
+      border-radius: 10px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      margin: 0 auto;
+    }
+    .zoom-caption {
+      margin-top: 10px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.88);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+    }
+
+    @media (max-width: 680px) {
+      .photo-viewport { height: 224px; }
+      .project-viewer {
+        flex-direction: column;
+        height: min(680px, calc(100dvh - 20px));
+        border-radius: 18px;
+      }
+      .project-viewer-sidebar {
+        width: 100%;
+        flex: 0 0 auto;
+        height: auto;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        align-items: center;
+        gap: 6px;
+        padding: 8px;
+      }
+      .window-controls { padding: 0 6px 0 2px; }
+      .sidebar-section-label, .sidebar-profile-card { display: none; }
+      .viewer-nav-btn { width: auto; flex: none; padding: 5px 9px; font-size: 12px; }
+      .project-viewer-content { padding: 16px; }
+      .viewer-stage { height: 210px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="portfolio">
+    <div class="portfolio-column">
+      <section class="intro">
+        <header class="name-row">
+          <div class="header-identity">
+            <button class="header-avatar" type="button" title="Открыть кейсы" onclick="openViewer('sites')">
+              <img src="assets/avatar.jpg" alt="Егор Филиппов" />
+            </button>
+            <h1>Егор Филиппов</h1>
+          </div>
+          <div class="header-actions">
+            <button class="header-cases-button" type="button" onclick="openViewer('sites')">Кейсы</button>
+            <a class="header-talk-button" href="https://t.me/efftz" target="_blank" rel="noreferrer">Написать</a>
+          </div>
+        </header>
+
+        <section class="photo-carousel" id="carousel" aria-label="Слайды проектов">
+          <div class="photo-viewport" id="carousel-viewport" tabindex="0" title="Нажмите для следующего слайда">
+            <div class="photo-slide is-current pos-top" data-case="sites" data-caption="Klikk — macOS-приложение и интерактивный сайт" data-sub="macOS + Web · тест печати на WebAudio и островок выреза">
+              <img src="assets/klikk-notch.jpg" alt="Klikk: интерактивный лендинг и макет выреза MacBook" />
+            </div>
+
+            <div class="photo-slide" data-case="sites" data-caption="Squeeze — UI продукта и модульный лендинг" data-sub="macOS + Web · офлайн-сжатие фото, видео, PDF и GIF">
+              <img src="assets/squeeze-cards.jpg" alt="Squeeze: модульная система карточек для сжатия медиа" />
+            </div>
+
+            <div class="photo-slide" data-case="games" data-caption="OVERSTEER — 3D дрифт-аркада в Godot и Blender" data-sub="3D + Геймдизайн · модели авто, каньон, шейдеры и VFX">
+              <img src="assets/oversteer-hero.jpg" alt="OVERSTEER: 3D дрифт-аркада в каньоне" />
+            </div>
+
+            <div class="photo-slide pos-top" data-case="games" data-caption="Drill Runners &amp; Hook &amp; Stack — мобильные игры" data-sub="Мобайл · боевой HUD, ангар, лиги и релиз в RuStore 5.0">
+              <img src="assets/drill-runners.jpg" alt="Drill Runners: мобильные экраны RuStore" />
+            </div>
+
+            <div class="photo-slide fit-contain" data-case="ai" data-caption="AI-инженерия — генераторы ассетов и инструменты Figma" data-sub="AI Design Engineering · pixelfix, CARFORGE 3D, Token Comparator">
+              <img src="assets/ai-pixelfix.jpg" alt="До и после: автоматическая очистка AI-ассетов пайплайном pixelfix" />
+            </div>
+          </div>
+
+          <div class="photo-caption">
+            <div class="caption-copy">
+              <button type="button" id="carousel-caption" class="caption-open-btn" onclick="openCurrentSlideCase()">Klikk — macOS-приложение и интерактивный сайт ↗</button>
+              <span id="carousel-sub" class="caption-sub">macOS + Web · тест печати на WebAudio и островок выреза</span>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="carousel-step-btn" onclick="stepSlide(-1)" aria-label="Предыдущий слайд">←</button>
+              <span id="carousel-counter" class="carousel-counter">1 / 5</span>
+              <button type="button" class="carousel-step-btn" onclick="stepSlide(1)" aria-label="Следующий слайд">→</button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="col-inner biography">
+        Lead Product Designer в <a class="text-link" href="#exp-wb">WB Такси</a>, до этого 3 года в <a class="text-link" href="#exp-yandex">Яндексе</a> (&gt;10M MAU). Проектирую мобильные продукты, дизайн-системы, лендинги, игры в <a class="text-link" href="https://www.rustore.ru/catalog/app/com.nedrazhaal.skyline" target="_blank" rel="noreferrer">RuStore</a> и собственные AI-инструменты для автоматизации дизайн-продакшена. Открыт к парт-тайму и удалённым проектам.
+      </section>
+
+      <section class="col-inner experience">
+        <article class="experience-item" id="exp-wb">
+          <div class="exp-header">
+            <span class="exp-company">
+              <span class="company-mark" style="background:#7c2ae8;">WB</span>
+              WB Такси
+            </span>
+            <span class="exp-period">06.2025 — н.в.</span>
+          </div>
+          <div class="exp-role">Lead Product Designer · продукт, визуал, 4 дизайнера</div>
+          <div class="metrics-row">
+            <span class="metric-badge"><span class="metric-up">−50%</span> выбор тарифа</span>
+            <span class="metric-badge"><span class="metric-up">94%</span> завершение</span>
+            <span class="metric-badge"><span class="metric-up">2.5×</span> AI-концептинг</span>
+          </div>
+          <div class="experience-impacts">
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">Архитектура заказа и 12 краевых состояний</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Перепроектировал главный экран, выбор тарифов и 12 краевых состояний (подача, ожидание, смена маршрута, отмены). По юзабилити-тестам на интерактивных HTML-прототипах (n=18) время выбора тарифа сократилось с 28 до 14 сек, а завершение сценария выросло с 74% до 94%.</p>
+              </div></div>
+            </div>
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">Дизайн-система, AI-пайплайн и промо-ролики</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Веду компонентную дизайн-систему (60+ компонентов для iOS/Android/Web) и дизайн-ревью, менторю 3 дизайнеров. Внедрил Midjourney, Flux, Kling и Higgsfield в подготовку концептов и промо-роликов для CPO — сократил цикл с 5 до 1–2 дней.</p>
+              </div></div>
+            </div>
+          </div>
+
+          <div class="project-thumbnails" aria-label="Папки кейсов">
+            <button class="project-thumbnail" type="button" onclick="openViewer('sites')">
+              <span class="project-thumbnail-surface">
+                <span class="thumb-media"><img src="assets/klikk-og.jpg" alt="Klikk и Squeeze" /></span>
+                <span class="thumb-meta">
+                  <span class="thumb-kicker">macOS + Web</span>
+                  <span class="thumb-title">Сайты и UI</span>
+                </span>
+              </span>
+            </button>
+            <button class="project-thumbnail" type="button" onclick="openViewer('games')">
+              <span class="project-thumbnail-surface">
+                <span class="thumb-media"><img src="assets/oversteer-hero.jpg" alt="Игры и 3D" /></span>
+                <span class="thumb-meta">
+                  <span class="thumb-kicker">RuStore · 3D</span>
+                  <span class="thumb-title">Игры и 3D</span>
+                </span>
+              </span>
+            </button>
+            <button class="project-thumbnail" type="button" onclick="openViewer('ai')">
+              <span class="project-thumbnail-surface">
+                <span class="thumb-media"><img src="assets/ai-pixelfix.jpg" alt="AI-инженерия" /></span>
+                <span class="thumb-meta">
+                  <span class="thumb-kicker">Figma + Агенты</span>
+                  <span class="thumb-title">AI-инженерия</span>
+                </span>
+              </span>
+            </button>
+            <button class="project-thumbnail" type="button" onclick="openViewer('wbtaxi')">
+              <span class="project-thumbnail-surface">
+                <span class="thumb-media metric-thumb metric-wb">
+                  <strong>−50%</strong>
+                  <span>выбор тарифа</span>
+                </span>
+                <span class="thumb-meta">
+                  <span class="thumb-kicker">Lead · 60+ DS</span>
+                  <span class="thumb-title">WB Такси</span>
+                </span>
+              </span>
+            </button>
+            <button class="project-thumbnail" type="button" onclick="openViewer('yandex')">
+              <span class="project-thumbnail-surface">
+                <span class="thumb-media metric-thumb metric-ya">
+                  <strong>+5.4 п.п.</strong>
+                  <span>D30 на 400k A/B</span>
+                </span>
+                <span class="thumb-meta">
+                  <span class="thumb-kicker">&gt;10M MAU</span>
+                  <span class="thumb-title">Яндекс</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </article>
+
+        <article class="experience-item" id="exp-yandex">
+          <div class="exp-header">
+            <span class="exp-company">
+              <span class="company-mark" style="background:#fc3f1d;">Я</span>
+              Яндекс
+            </span>
+            <span class="exp-period">05.2022 — 05.2025</span>
+          </div>
+          <div class="exp-role">Senior Product Designer · геймификация, медиа, &gt;10M MAU</div>
+          <div class="metrics-row">
+            <span class="metric-badge"><span class="metric-up">+5.4 п.п.</span> D30 возвращаемость</span>
+            <span class="metric-badge"><span class="metric-up">+33%</span> глубина медиа</span>
+          </div>
+          <div class="experience-impacts">
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">Системы наград и механики вовлечения</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Спроектировал сквозную прогрессию, задания и ачивки (24 глубинных интервью + юзабилити-тесты). По итогам 3-месячного A/B на 400k пользователей возвращаемость D30 выросла с 18.0% до 23.4%, а выполнение заданий — с 11% до 16.5%.</p>
+              </div></div>
+            </div>
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">Медиа-сценарии и информационная архитектура</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Переработал карточки и навигацию медиа-раздела: по результатам 2-месячного A/B-эксперимента глубина просмотра выросла с 2.1 до 2.8 материалов за сессию, отказы на первом экране упали с 31% до 22%.</p>
+              </div></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience-item" id="exp-own">
+          <div class="exp-header">
+            <span class="exp-company">
+              <span class="company-mark" style="background:#0077ff;">E</span>
+              Собственные продукты и AI-системы
+            </span>
+            <span class="exp-period">2024 — 2026</span>
+          </div>
+          <div class="exp-role">Приложения macOS, мобильные игры и инженерная автоматизация</div>
+          <div class="metrics-row">
+            <span class="metric-badge"><span class="metric-up">5.0</span> в RuStore</span>
+            <span class="metric-badge">3 macOS-утилиты</span>
+            <span class="metric-badge">Figma + LLM</span>
+          </div>
+          <div class="experience-impacts">
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">Нативные macOS-приложения и сайты (Klikk, Squeeze, Crease)</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Создал UI, иконки и интерактивные промо-сайты для трёх утилит: Klikk (звук механических свитчей по силе нажатия с тестом печати на WebAudio), Squeeze (сжатие фото/видео/PDF/GIF на маке) и Crease (складывание экрана по датчику угла крышки).</p>
+              </div></div>
+            </div>
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">Игры и 3D: Hook &amp; Stack, Drill Runners, OVERSTEER</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Полный цикл от геймдизайна и UI до ассетов и публикации: <a class="text-link" href="https://www.rustore.ru/catalog/app/com.nedrazhaal.skyline" target="_blank" rel="noreferrer">Hook &amp; Stack</a> (RuStore 5.0 за 4 недели), пиксельный рогалик Drill Runners и 3D дрифт-аркада OVERSTEER (модели в Blender, стилизованный мир, шейдеры).</p>
+              </div></div>
+            </div>
+            <div class="impact-accordion">
+              <button class="impact-trigger" type="button">
+                <span class="impact-arrow">↣</span>
+                <span class="impact-label">AI-инженерия: автосборка Figma, боты и генераторы</span>
+              </button>
+              <div class="impact-panel"><div class="impact-panel-inner">
+                <p class="impact-body">Собрал .md-агентные пайплайны для пакетного клонирования и сборки экранов в Figma через Plugin API, плагин Token Comparator, Telegram-бот заявок в дизайн-систему (DS Request Bot), галерею прототипов Protobook и конвейеры постобработки 3D/пиксель-ассетов.</p>
+              </div></div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="col-inner">
+        <div class="skills-group" id="skills">
+          <button class="skills-trigger" type="button" aria-expanded="false">
+            <span class="impact-arrow">↣</span>
+            <span class="nav-link-label">Ключевые компетенции</span>
+          </button>
+          <div class="skills-panel-shell">
+            <div class="skills-panel-clip">
+              <div class="skills-panel">
+                <div>
+                  <h3 class="skills-role-title">Продукт, UX/UI и дизайн-системы</h3>
+                  <ul class="skills-list">
+                    <li>мобильные приложения (iOS/Android), лендинги, презентации и макеты;</li>
+                    <li>Figma: дизайн-токены, Variants, Auto Layout, библиотеки и дизайн-ревью;</li>
+                    <li>глубинные интервью, юзабилити-тесты, A/B-эксперименты и геймификация;</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="skills-role-title">Арт-дирекшн, 3D и моушн</h3>
+                  <ul class="skills-list">
+                    <li>визуальный язык, концептинг, 3D-графика (Blender / AI) и промо-ролики;</li>
+                    <li>управление дизайн-командой, постановка задач, онбординг и менторинг;</li>
+                    <li>чемпион России WorldSkills (графический дизайн);</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="skills-role-title">AI-инженерия и разработка</h3>
+                  <ul class="skills-list">
+                    <li>многошаговые .md-агенты, Figma Plugin API, автоматизация макетов и ресайзов;</li>
+                    <li>Midjourney, Flux, Kling, Higgsfield, Seedream + Python-постобработка ассетов;</li>
+                    <li>HTML/CSS/JS, Python, TypeScript, React, Three.js, GSAP, Claude Code / Codex;</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-links">
+          <a class="text-link" href="https://t.me/efftz" target="_blank" rel="noreferrer">Telegram</a>
+          <a class="text-link" href="https://hirehi.ru/resume/h3uCJyHvQl" target="_blank" rel="noreferrer">HireHi CV</a>
+          <a class="text-link" href="https://www.rustore.ru/catalog/app/com.nedrazhaal.skyline" target="_blank" rel="noreferrer">RuStore</a>
+          <a class="text-link" href="mailto:e.filippovv@gmail.com">Почта</a>
+        </div>
+        <span>Москва · 2026</span>
+      </footer>
+    </div>
+  </main>
+
+  <dialog class="project-viewer" id="viewer" tabindex="-1" aria-label="Просмотр кейсов">
+    <aside class="project-viewer-sidebar">
+      <div class="window-controls">
+        <button class="window-dot window-close" type="button" aria-label="Закрыть" onclick="closeViewer()"></button>
+        <button class="window-dot window-min" type="button" disabled></button>
+        <button class="window-dot window-max" type="button" disabled></button>
+      </div>
+      <div class="sidebar-section-label">Проекты</div>
+      <button class="viewer-nav-btn" data-case="sites" onclick="selectCase('sites')">📁 Сайты и DS</button>
+      <button class="viewer-nav-btn" data-case="games" onclick="selectCase('games')">📁 Игры и 3D</button>
+      <button class="viewer-nav-btn" data-case="ai" onclick="selectCase('ai')">📁 AI-инженерия</button>
+      <button class="viewer-nav-btn" data-case="wbtaxi" onclick="selectCase('wbtaxi')">📁 WB Такси</button>
+      <button class="viewer-nav-btn" data-case="yandex" onclick="selectCase('yandex')">📁 Яндекс</button>
+      <div class="sidebar-profile-card">
+        <img src="assets/avatar.jpg" alt="Егор Филиппов" />
+        <div class="sidebar-profile-meta">
+          <strong>Егор Филиппов</strong>
+          <span>Lead · AI Designer</span>
+        </div>
+      </div>
+    </aside>
+    <div class="project-viewer-content" id="viewer-body"></div>
+  </dialog>
+
+  <dialog class="zoom-modal" id="zoom-modal" onclick="this.close()">
+    <img id="zoom-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+    <div id="zoom-cap" class="zoom-caption"></div>
+  </dialog>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.photo-slide'));
+    const viewport = document.getElementById('carousel-viewport');
+    const captionBtn = document.getElementById('carousel-caption');
+    const captionSub = document.getElementById('carousel-sub');
+    const counterEl = document.getElementById('carousel-counter');
+    let idx = 0;
+
+    function showSlide(nextIdx) {
+      slides[idx].classList.remove('is-current');
+      idx = (nextIdx + slides.length) % slides.length;
+      slides[idx].classList.add('is-current');
+      captionBtn.textContent = slides[idx].dataset.caption + ' ↗';
+      captionSub.textContent = slides[idx].dataset.sub || '';
+      counterEl.textContent = `${idx + 1} / ${slides.length}`;
+    }
+
+    function stepSlide(delta) {
+      showSlide(idx + delta);
+    }
+
+    function openCurrentSlideCase() {
+      openViewer(slides[idx].dataset.case || 'sites');
+    }
+
+    viewport.addEventListener('click', () => stepSlide(1));
+    viewport.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); stepSlide(1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); stepSlide(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stepSlide(-1); }
+    });
+
+    document.querySelectorAll('.impact-trigger').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btn.closest('.impact-accordion').classList.toggle('is-open');
+      });
+    });
+
+    const skillsGroup = document.getElementById('skills');
+    skillsGroup.querySelector('.skills-trigger').addEventListener('click', () => {
+      const open = skillsGroup.classList.toggle('is-open');
+      skillsGroup.querySelector('.skills-trigger').setAttribute('aria-expanded', open);
+    });
+
+    const CASES = {
+      sites: {
+        kicker: 'Продукты и лендинги · UI/UX, дизайн-системы, код',
+        title: 'Klikk, Squeeze и Crease — от приложения до промо-сайта',
+        desc: 'Три собственных macOS-продукта, полностью спроектированных и собранных от интерфейса приложения до продающих лендингов с интерактивными демо: работа с сетками, типографикой, микроанимацией, адаптивной вёрсткой и визуальным сторителлингом.',
+        metrics: ['Интерактивные демо на WebAudio/WebGL', '100% ручная вёрстка и UI', 'Единая система стилей и ассетов'],
+        gallery: [
+          { tab: 'Klikk · Островок', img: 'assets/klikk-notch.jpg', cap: 'Klikk: макет интерфейса в вырезе MacBook и 18 механических переключателей' },
+          { tab: 'Klikk · Клавиатура', img: 'assets/klikk-kbd.jpg', cap: 'Интерактивный тест печати в браузере на настоящем звуковом движке продукта' },
+          { tab: 'Klikk · Обложка', img: 'assets/klikk-og.jpg', cap: 'Живая клавиатура с откликом по силе нажатия и 4 звуковых пака' },
+          { tab: 'Squeeze · Карточки', img: 'assets/squeeze-cards.jpg', cap: 'Squeeze: модульная система карточек для сжатия фото, видео, PDF и GIF' },
+          { tab: 'Squeeze · Промо', img: 'assets/squeeze-og.jpg', cap: 'Первый экран и визуальное доказательство сжатия (210 КБ → 88 КБ)' },
+          { tab: 'Crease · Крышка', img: 'assets/crease-hero.jpg', cap: 'Crease: сайт с эффектом складывания экрана вслед за крышкой MacBook' }
+        ]
+      },
+      games: {
+        kicker: 'Игры, геймдизайн и 3D · RuStore · Godot · Blender',
+        title: 'OVERSTEER, Drill Runners и Hook & Stack',
+        desc: 'Полный цикл создания мобильных и 3D-игр в одиночку: концепт, арт-дирекшн, UI/UX-системы, 3D-модели в Blender и шейдеры в Godot, генерация и чистка ассетов, монетизация и публикация. Hook & Stack вышла в RuStore за 4 недели и держит рейтинг 5.0.',
+        metrics: ['Hook & Stack: RuStore 5.0', '3D-моделинг в Blender + Godot', 'Шейдеры, VFX и UI-системы'],
+        gallery: [
+          { tab: 'OVERSTEER · Мир', img: 'assets/oversteer-hero.jpg', cap: 'OVERSTEER: 3D ралли-хэтчбек из Blender и стилизованный каньон в Godot' },
+          { tab: 'OVERSTEER · 3D авто', img: 'assets/oversteer-3d.jpg', cap: 'CARFORGE: 3D-моделирование кузова, обвеса, дисков и UV-развёртки в Blender' },
+          { tab: 'Drill Runners · UI', img: 'assets/drill-runners.jpg', cap: 'Drill Runners: 7 экранов RuStore — боевой HUD, боссы, ангар и контракты' },
+          { tab: 'Hook & Stack · UI', img: 'assets/hook-ui.jpg', cap: 'Hook & Stack: редизайн интерфейсов — главный экран, лига арены и награды' },
+          { tab: 'Hook & Stack · Сайт', img: 'assets/hook-landing.jpg', cap: 'Промо-сайт игры на WebGL со встроенной версией игры' }
+        ],
+        link: { url: 'https://www.rustore.ru/catalog/app/com.nedrazhaal.skyline', label: 'Открыть Hook & Stack в RuStore' }
+      },
+      ai: {
+        kicker: 'AI Design Engineering · Автоматизация дизайна и агенты',
+        title: 'Системы автопроизводства макетов, ассетов и инструментов Figma',
+        desc: 'Строю не разовые генерации в промпт-окне, а воспроизводимые инженерные инструменты: плагины и связку LLM + Figma Plugin API, многоагентные .md-воркфлоу, скрипты постобработки ассетов и внутреннюю веб-инфраструктуру для дизайн-команд.',
+        metrics: ['Figma Plugin API + TypeScript', '.md-агенты и пайплайны', 'DS Request Bot (aiogram)', 'Protobook (VPS + Python)'],
+        gallery: [
+          { tab: 'Пиксель-пайплайн', img: 'assets/ai-pixelfix.jpg', cap: 'До → После: генерация фонов и персонажей + автоматический Python-скрипт выравнивания сетки и палитры (pixelfix)' },
+          { tab: 'Token Comparator', img: 'assets/token-comparator.jpg', cap: 'Собственный Figma-плагин (TypeScript): сверка цветов макета с эталонной библиотекой Variables по Delta E' },
+          { tab: '3D-конвейер Blender', img: 'assets/oversteer-3d.jpg', cap: 'CARFORGE: параметрическая сборка 3D-машин в Blender headless и автоматический аудит геометрии' },
+          { tab: 'Рефакторинг UI', img: 'assets/hook-ui.jpg', cap: 'Итеративный перевод перегруженного игрового HUD в чистую компонентную сетку' }
+        ],
+        bullets: [
+          '<strong>Figma + LLM-пайплайн:</strong> автоматическая сборка вариантов и 12 краевых состояний по .md-спецификации, проверка слоёв/шрифтов и плагин Token Comparator для сверки дизайн-токенов.',
+          '<strong>DS Request Bot:</strong> Telegram-бот для дизайн-системы (aiogram) с пошаговым приёмом заявок, картинками и кнопками согласования в командном чате.',
+          '<strong>Protobook:</strong> собственная галерея живых HTML-прототипов на VPS (Python + Caddy) для загрузки ZIP/HTML-сборок и тестирования сценариев на реальных устройствах.'
+        ]
+      },
+      wbtaxi: {
+        kicker: 'WB Такси · Lead Product Designer · 06.2025 — н.в.',
+        title: 'Главный экран, тарифы и 12 краевых состояний (под NDA)',
+        desc: 'Лидирую продуктовый и визуальный дизайн в команде из 4 дизайнеров и ~15 разработчиков. Детали интерфейсов закрыты NDA, результаты и метрики подтверждены тестами и продакшн-циклами.',
+        metrics: ['Выбор тарифа: 28 → 14 сек', 'Завершение: 74% → 94%', '60+ компонентов DS', 'Промо-цикл 2.5× быстрее'],
+        bullets: [
+          '<strong>Архитектура заказа:</strong> перепроектировал главный экран, сценарий выбора тарифов и 12 краевых состояний (подача, ожидание, смена маршрута, отмены). На модерируемых юзабилити-тестах интерактивных HTML-прототипов (n=18, 2 итерации) время выбора тарифа упало с 28 до 14 сек (−50%), завершение сценария выросло с 74% до 94%.',
+          '<strong>Дизайн-система и спецификации:</strong> выстроил единую библиотеку в Figma (60+ компонентов, токены, состояния, accessibility для iOS/Android/Web), провожу еженедельные дизайн-ревью и менторю 3 дизайнеров.',
+          '<strong>AI-продакшн и 3D:</strong> поставил пайплайн на Midjourney, Flux, Kling и Higgsfield для концептов и промо-роликов для CPO — сократил цикл подготовки визуальных вариантов с 5 до 1–2 дней.'
+        ]
+      },
+      yandex: {
+        kicker: 'Яндекс · Senior Product Designer · 05.2022 — 05.2025',
+        title: 'Геймификация, системы наград и медиа-сценарии (>10M MAU)',
+        desc: 'Отвечал за сквозную прогрессию, уровни, задания и витрины наград на аудитории более 10 млн MAU, а также за информационную архитектуру медиа-разделов. Все решения подтверждались интервью, юзабилити-тестами прототипов и длинными A/B-экспериментами.',
+        metrics: ['D30: 18.0% → 23.4% (400k A/B)', 'Задания: 11.0% → 16.5%', 'Глубина медиа: 2.1 → 2.8 (+33%)', 'Отказы первого экрана: −9 п.п.'],
+        bullets: [
+          '<strong>Системы наград (2023–2024):</strong> 24 глубинных интервью, серия тестов на прототипах, 3-месячный A/B на 400 000 пользователей дал +5.4 п.п. к возвращаемости D30.',
+          '<strong>Медиа-раздел (2024–2025):</strong> переработка карточек и навигации подняла глубину просмотра на +33% за 2 месяца эксперимента и снизила отказы с 31% до 22%.',
+          '<strong>Процессы:</strong> детальные дизайн-спецификации, UI-киты, состояния в Figma и дизайн-ревью на этапе QA перед выкаткой.'
+        ]
+      }
+    };
+
+    const viewer = document.getElementById('viewer');
+    const viewerBody = document.getElementById('viewer-body');
+    const zoomModal = document.getElementById('zoom-modal');
+    const zoomImg = document.getElementById('zoom-img');
+    const zoomCap = document.getElementById('zoom-cap');
+    let activeCaseKey = 'sites';
+    let activeGalleryIdx = 0;
+
+    function openZoom(src, cap) {
+      zoomImg.src = src;
+      zoomImg.alt = cap;
+      zoomCap.textContent = cap;
+      if (!zoomModal.open) zoomModal.showModal();
+    }
+
+    function renderGalleryItem(c, gIdx) {
+      activeGalleryIdx = gIdx;
+      const item = c.gallery[gIdx];
+      const stageImg = document.getElementById('viewer-stage-img');
+      const stageCap = document.getElementById('viewer-stage-cap');
+      const stage = document.getElementById('viewer-stage');
+      if (!stageImg || !item) return;
+      stageImg.src = item.img;
+      stageImg.alt = item.cap;
+      stageCap.textContent = item.cap;
+      stage.onclick = () => openZoom(item.img, item.cap);
+      document.querySelectorAll('.viewer-tab-btn').forEach((b, i) => {
+        b.classList.toggle('is-active', i === gIdx);
+      });
+    }
+
+    function selectCase(key, gIdx = 0) {
+      const c = CASES[key];
+      if (!c) return;
+      activeCaseKey = key;
+      document.querySelectorAll('.viewer-nav-btn').forEach((b) => {
+        const active = b.dataset.case === key;
+        b.classList.toggle('is-selected', active);
+        if (active && b.scrollIntoView) {
+          b.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+        }
+      });
+
+      const galleryHtml = c.gallery ? `
+        <div class="viewer-gallery">
+          <div class="viewer-stage" id="viewer-stage" title="Нажмите, чтобы увеличить">
+            <img id="viewer-stage-img" src="${c.gallery[gIdx].img}" alt="${c.gallery[gIdx].cap}" />
+            <span class="viewer-stage-zoom">увеличить ↗</span>
+          </div>
+          <div class="viewer-stage-caption" id="viewer-stage-cap">${c.gallery[gIdx].cap}</div>
+          <div class="viewer-tabs">
+            ${c.gallery.map((g, i) => `
+              <button type="button" class="viewer-tab-btn${i === gIdx ? ' is-active' : ''}" onclick="renderGalleryItem(CASES['${key}'], ${i})">${g.tab}</button>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      const bulletsHtml = c.bullets ? `
+        <div class="viewer-bullets">
+          ${c.bullets.map(b => `<div>${b}</div>`).join('')}
+        </div>
+      ` : '';
+
+      const linkHtml = c.link ? `
+        <div class="viewer-links">
+          <a class="text-link" href="${c.link.url}" target="_blank" rel="noreferrer">${c.link.label} →</a>
+        </div>
+      ` : '';
+
+      viewerBody.innerHTML = `
+        <div class="viewer-kicker">${c.kicker}</div>
+        <div class="viewer-title">${c.title}</div>
+        <p class="viewer-desc">${c.desc}</p>
+        <div class="viewer-metrics">${c.metrics.map(m => `<span class="viewer-pill">${m}</span>`).join('')}</div>
+        ${galleryHtml}
+        ${bulletsHtml}
+        ${linkHtml}
+      `;
+      if (c.gallery) renderGalleryItem(c, gIdx);
+      viewerBody.scrollTop = 0;
+    }
+
+    function openViewer(key) {
+      selectCase(key, 0);
+      if (!viewer.open) viewer.showModal();
+      viewer.focus({ preventScroll: true });
+      const activeBtn = viewer.querySelector('.viewer-nav-btn.is-selected');
+      if (activeBtn) {
+        activeBtn.scrollIntoView({ inline: 'center', block: 'nearest' });
+      }
+    }
+
+    function closeViewer() {
+      viewer.close();
+    }
+
+    viewer.addEventListener('click', (e) => {
+      if (e.target === viewer) closeViewer();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!viewer.open || zoomModal.open) return;
+      const c = CASES[activeCaseKey];
+      if (!c || !c.gallery) return;
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        renderGalleryItem(c, (activeGalleryIdx + 1) % c.gallery.length);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        renderGalleryItem(c, (activeGalleryIdx - 1 + c.gallery.length) % c.gallery.length);
+      }
+    });
+  </script>
+</body>
+</html>
